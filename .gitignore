@@ -1,0 +1,11 @@
+# Course datasets (not redistributed)
+datasets/
+
+# Tableau temp and lock files
+*.twbr
+~*
+*.tdsx~
+
+# OS
+.DS_Store
+Thumbs.db
